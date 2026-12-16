@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Bird Style | Basic</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="heading"><div><p class="eyebrow">VIBE CODING • BASIC EDITION</p><h1>SKY HOPPER</h1></div><span class="badge">ARCADE / 01</span></header>
+    <section class="panel" aria-label="Side-scrolling bird and pipes game">
+      <div class="panel-top"><span>MISSION: FLY THROUGH THE GAPS</span><span id="status" aria-live="polite">READY</span></div>
+      <div class="play-area">
+        <canvas id="game" width="960" height="540" aria-label="Sky Hopper playfield"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="card"><div class="symbol" aria-hidden="true">✦</div><h2 id="overlayTitle">READY TO FLY?</h2><p id="overlayText">Tap Space or click the sky to flap upward. Fly between the pipes without touching them!</p><button id="startButton" type="button">START GAME →</button></div>
+        </div>
+      </div>
+      <div class="footer"><div class="controls"><kbd>SPACE</kbd><span>or</span><kbd>CLICK</kbd><span>FLAP UP</span></div><button id="restartButton" class="secondary" type="button">↻ RESTART</button></div>
+    </section>
+    <p class="hint">Gravity gently pulls your bird down. Time your flaps to glide through each opening.</p>
+  </main>
+</body>
+</html>
